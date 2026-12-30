@@ -1,0 +1,163 @@
+<resources>
+    <string name="app_name">绘标工坊</string>
+
+    <!-- Tabs -->
+    <string name="tab_studio">工坊</string>
+    <string name="tab_apps">应用</string>
+    <string name="tab_themes">方案</string>
+    <string name="tab_settings">设置</string>
+
+    <!-- Common -->
+    <string name="cancel">取消</string>
+    <string name="confirm">确认</string>
+    <string name="save">保存</string>
+    <string name="delete">删除</string>
+    <string name="reset">重置</string>
+    <string name="close">关闭</string>
+    <string name="retry">重试</string>
+    <string name="pause">暂停</string>
+    <string name="resume">继续</string>
+    <string name="done">完成</string>
+    <string name="apply">应用</string>
+    <string name="edit">编辑</string>
+    <string name="duplicate">复制</string>
+    <string name="rename">重命名</string>
+    <string name="create">新建</string>
+    <string name="export">导出</string>
+    <string name="share">分享</string>
+    <string name="search">搜索</string>
+
+    <!-- Studio -->
+    <string name="studio_title">绘标工坊</string>
+    <string name="studio_preview_title">Niagara 实时预览</string>
+    <string name="studio_presets">风格预设</string>
+    <string name="studio_default_engine">默认生成引擎</string>
+    <string name="engine_procedural">程序化重绘</string>
+    <string name="engine_text_symbol">文字/符号</string>
+    <string name="engine_ai_redraw">AI 重绘</string>
+    <string name="studio_shape">图标形状</string>
+    <string name="studio_scale">前景缩放</string>
+    <string name="studio_color_mode">配色方案</string>
+    <string name="studio_material">材质质感</string>
+    <string name="studio_stroke">描边宽度</string>
+    <string name="studio_shadow">阴影强度</string>
+    <string name="studio_extract_adaptive">提取自适应前景层</string>
+    <string name="studio_remove_background">智能去底（去除原图标底色）</string>
+    <string name="studio_removal_tolerance">去底容差</string>
+    <string name="studio_foreground_tint_color">前景单色颜色</string>
+    <string name="studio_tint_foreground">前景单色化着色</string>
+    <string name="apps_invert_glyph">反色提取前景与底色</string>
+    <string name="studio_ai_workspace_title">AI 图生图工作台</string>
+    <string name="studio_ai_active_profile">当前 AI 模型配置</string>
+    <string name="studio_ai_prompt_label">全局 AI 风格提示词（{appName} 会替换为应用名）</string>
+    <string name="studio_ai_preset_white">纯白极简</string>
+    <string name="studio_ai_preset_glass">玻璃立体</string>
+    <string name="studio_ai_preset_line">极简线条</string>
+    <string name="studio_ai_preview_5">试画上方 5 个预览应用</string>
+    <string name="studio_ai_open_batch_apps">前往应用列表勾选批量生成</string>
+    <string name="studio_ai_configure_cta">去设置配置 AI 模型</string>
+    <string name="apps_batch_ai_short">AI 批量</string>
+    <string name="apps_select_all">全选</string>
+    <string name="apps_clear_selection">清空</string>
+    <string name="settings_ai_active_badge">当前使用</string>
+    <string name="settings_go_ai_studio">前往工坊使用 AI 图生图</string>
+    <string name="studio_text_decoration">几何装饰</string>
+    <string name="studio_font_weight">字重</string>
+    <string name="studio_font_style">字体风格</string>
+    <string name="studio_export_cta">导出图标包 / 应用到 Niagara</string>
+
+    <!-- Shapes -->
+    <string name="shape_squircle">超椭圆</string>
+    <string name="shape_circle">圆形</string>
+    <string name="shape_rounded_square">圆角矩形</string>
+    <string name="shape_teardrop">水滴</string>
+    <string name="shape_hexagon">六边形</string>
+    <string name="shape_frameless">无底板</string>
+
+    <!-- Color Modes -->
+    <string name="color_original_palette">原图标取色</string>
+    <string name="color_material_you">Material You</string>
+    <string name="color_mono_light">浅色单色</string>
+    <string name="color_mono_dark">深色单色</string>
+    <string name="color_custom_solid">自定义纯色</string>
+    <string name="color_custom_gradient">自定义渐变</string>
+
+    <!-- Material Styles -->
+    <string name="material_flat">扁平</string>
+    <string name="material_frosted_glass">磨砂毛玻璃</string>
+    <string name="material_neumorphic">柔和微拟物</string>
+    <string name="material_line_outline">单色线性</string>
+    <string name="material_minimal_glyph">极简图形</string>
+
+    <!-- Decorations -->
+    <string name="deco_none">无</string>
+    <string name="deco_ring">外环</string>
+    <string name="deco_dot_accent">圆点</string>
+    <string name="deco_corner_badge">角标</string>
+    <string name="deco_geometric_grid">网格</string>
+    <string name="deco_diagonal_split">斜切</string>
+
+    <!-- Apps -->
+    <string name="apps_search_hint">搜索应用名称或包名…</string>
+    <string name="apps_filter_all">全部</string>
+    <string name="apps_filter_new">未适配</string>
+    <string name="apps_filter_override">已覆盖</string>
+    <string name="apps_filter_ai">AI 已缓存</string>
+    <string name="apps_new_banner_title">检测到 %1$d 个未适配的新应用</string>
+    <string name="apps_new_banner_action">一键补画</string>
+    <string name="apps_multi_select">多选批量</string>
+    <string name="apps_exit_select">退出多选</string>
+    <string name="apps_selected_count">已选 %1$d 个</string>
+    <string name="apps_batch_ai">AI 批量重绘</string>
+    <string name="apps_batch_confirm_title">确认发起 AI 批量生成</string>
+    <string name="apps_batch_confirm_body">使用配置：%1$s\n模型：%2$s\n勾选数量：%3$d\n已有缓存（自动跳过）：%4$d\n实际发起请求：%5$d</string>
+    <string name="apps_batch_progress_title">正在 AI 批量重绘</string>
+    <string name="apps_batch_no_profile">请先在「设置」中添加 AI 服务商配置。</string>
+    <string name="apps_single_editor_title">单应用图标微调</string>
+    <string name="apps_custom_text_hint">自定义文字 / 缩写（留空自动提取）</string>
+    <string name="apps_ai_prompt_hint">独立 AI 提示词覆盖（留空用默认）</string>
+    <string name="apps_ai_generate">使用 AI 生成</string>
+    <string name="apps_ai_regenerate">强制重新生成（忽略缓存）</string>
+    <string name="apps_export_png">导出单图 PNG</string>
+    <string name="apps_reset_override">恢复主题默认</string>
+    <string name="apps_empty">没有找到匹配的应用。</string>
+
+    <!-- Themes -->
+    <string name="themes_title">主题方案</string>
+    <string name="themes_new">新建方案</string>
+    <string name="themes_active">当前使用</string>
+    <string name="themes_export_config">导出包名设置</string>
+    <string name="themes_export_name">图标包名称</string>
+    <string name="themes_export_pkg">导出包名</string>
+    <string name="themes_fixed_pkg_hint">默认固定包名可在 Niagara 中直接覆盖更新，无需重新选择。</string>
+    <string name="themes_advanced_custom_pkg">使用独立自定义包名（高级）</string>
+    <string name="themes_niagara_guide_title">如何在 Niagara Launcher 中生效</string>
+    <string name="themes_niagara_guide_body">1. 导出并安装生成的图标包 APK。\n2. 打开 Niagara 设置 → 外观 → 图标包。\n3. 选择你导出的绘标工坊图标包。\n4. 后续调整风格只需使用同包名重新导出并覆盖安装即可。</string>
+
+    <!-- Settings -->
+    <string name="settings_ai_profiles">AI 模型服务配置</string>
+    <string name="settings_add_profile">新增配置</string>
+    <string name="settings_profile_name">配置名称</string>
+    <string name="settings_provider_type">接口协议</string>
+    <string name="settings_base_url">Base URL</string>
+    <string name="settings_api_key">API Key</string>
+    <string name="settings_model_name">模型名称（支持自由输入）</string>
+    <string name="settings_prompt_template">默认风格提示词</string>
+    <string name="settings_use_reference">将原图标作为参考图传入（图生图）</string>
+    <string name="settings_language">界面语言</string>
+    <string name="lang_system">跟随系统</string>
+    <string name="lang_en">English</string>
+    <string name="lang_zh_cn">简体中文</string>
+    <string name="settings_cache_title">AI 图标本地缓存</string>
+    <string name="settings_cache_clear">清空缓存</string>
+    <string name="settings_about">版本与渠道</string>
+
+    <!-- Export -->
+    <string name="export_sheet_title">导出标准图标包 APK</string>
+    <string name="export_building">正在手机端组装并签名 APK…</string>
+    <string name="export_success">图标包 APK 已生成！</string>
+    <string name="export_install_now">立即安装 / 覆盖更新</string>
+    <string name="export_save_apk">保存 APK 文件</string>
+    <string name="export_share_apk">分享 APK</string>
+    <string name="export_play_hint">Google Play 合规版通过系统文件选择器或分享面板导出 APK，请在文件管理器中点击安装以接入 Niagara Launcher。</string>
+</resources>

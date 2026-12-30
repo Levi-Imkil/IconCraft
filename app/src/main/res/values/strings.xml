@@ -1,0 +1,163 @@
+<resources>
+    <string name="app_name">IconCraft</string>
+
+    <!-- Tabs -->
+    <string name="tab_studio">Studio</string>
+    <string name="tab_apps">Apps</string>
+    <string name="tab_themes">Themes</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="reset">Reset</string>
+    <string name="close">Close</string>
+    <string name="retry">Retry</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="done">Done</string>
+    <string name="apply">Apply</string>
+    <string name="edit">Edit</string>
+    <string name="duplicate">Duplicate</string>
+    <string name="rename">Rename</string>
+    <string name="create">Create</string>
+    <string name="export">Export</string>
+    <string name="share">Share</string>
+    <string name="search">Search</string>
+
+    <!-- Studio -->
+    <string name="studio_title">IconCraft Studio</string>
+    <string name="studio_preview_title">Niagara Live Preview</string>
+    <string name="studio_presets">Style Presets</string>
+    <string name="studio_default_engine">Default Engine</string>
+    <string name="engine_procedural">Procedural</string>
+    <string name="engine_text_symbol">Text / Symbol</string>
+    <string name="engine_ai_redraw">AI Redraw</string>
+    <string name="studio_shape">Icon Shape</string>
+    <string name="studio_scale">Foreground Scale</string>
+    <string name="studio_color_mode">Color Mode</string>
+    <string name="studio_material">Material Style</string>
+    <string name="studio_stroke">Stroke Width</string>
+    <string name="studio_shadow">Drop Shadow</string>
+    <string name="studio_extract_adaptive">Extract Adaptive Foreground</string>
+    <string name="studio_remove_background">Smart Background Removal</string>
+    <string name="studio_removal_tolerance">Removal Tolerance</string>
+    <string name="studio_foreground_tint_color">Foreground Tint Color</string>
+    <string name="studio_tint_foreground">Monochrome Foreground Tint</string>
+    <string name="apps_invert_glyph">Invert Foreground / Background</string>
+    <string name="studio_ai_workspace_title">AI Image-to-Image Studio</string>
+    <string name="studio_ai_active_profile">Active AI Profile</string>
+    <string name="studio_ai_prompt_label">Global AI Style Prompt ({appName} = app name)</string>
+    <string name="studio_ai_preset_white">Pure White Glyph</string>
+    <string name="studio_ai_preset_glass">Frosted 3D</string>
+    <string name="studio_ai_preset_line">Minimal Line</string>
+    <string name="studio_ai_preview_5">Test on 5 Preview Apps</string>
+    <string name="studio_ai_open_batch_apps">Select Apps for Batch AI</string>
+    <string name="studio_ai_configure_cta">Configure AI Model in Settings</string>
+    <string name="apps_batch_ai_short">AI Batch</string>
+    <string name="apps_select_all">Select All</string>
+    <string name="apps_clear_selection">Clear</string>
+    <string name="settings_ai_active_badge">Active</string>
+    <string name="settings_go_ai_studio">Go to AI Image-to-Image Studio</string>
+    <string name="studio_text_decoration">Geometric Decoration</string>
+    <string name="studio_font_weight">Font Weight</string>
+    <string name="studio_font_style">Font Style</string>
+    <string name="studio_export_cta">Export Icon Pack / Apply</string>
+
+    <!-- Shapes -->
+    <string name="shape_squircle">Squircle</string>
+    <string name="shape_circle">Circle</string>
+    <string name="shape_rounded_square">Rounded</string>
+    <string name="shape_teardrop">Teardrop</string>
+    <string name="shape_hexagon">Hexagon</string>
+    <string name="shape_frameless">Frameless</string>
+
+    <!-- Color Modes -->
+    <string name="color_original_palette">Original Palette</string>
+    <string name="color_material_you">Material You</string>
+    <string name="color_mono_light">Mono Light</string>
+    <string name="color_mono_dark">Mono Dark</string>
+    <string name="color_custom_solid">Solid</string>
+    <string name="color_custom_gradient">Gradient</string>
+
+    <!-- Material Styles -->
+    <string name="material_flat">Flat</string>
+    <string name="material_frosted_glass">Frosted Glass</string>
+    <string name="material_neumorphic">Neumorphic</string>
+    <string name="material_line_outline">Line Outline</string>
+    <string name="material_minimal_glyph">Minimal Glyph</string>
+
+    <!-- Decorations -->
+    <string name="deco_none">None</string>
+    <string name="deco_ring">Ring</string>
+    <string name="deco_dot_accent">Dot</string>
+    <string name="deco_corner_badge">Corner</string>
+    <string name="deco_geometric_grid">Grid</string>
+    <string name="deco_diagonal_split">Split</string>
+
+    <!-- Apps -->
+    <string name="apps_search_hint">Search apps or package names…</string>
+    <string name="apps_filter_all">All</string>
+    <string name="apps_filter_new">New</string>
+    <string name="apps_filter_override">Custom</string>
+    <string name="apps_filter_ai">AI Cached</string>
+    <string name="apps_new_banner_title">%1$d new unadapted app(s) detected</string>
+    <string name="apps_new_banner_action">Adapt All</string>
+    <string name="apps_multi_select">Multi-select</string>
+    <string name="apps_exit_select">Done selecting</string>
+    <string name="apps_selected_count">%1$d selected</string>
+    <string name="apps_batch_ai">Batch AI Redraw</string>
+    <string name="apps_batch_confirm_title">Confirm Batch AI Generation</string>
+    <string name="apps_batch_confirm_body">Profile: %1$s\nModel: %2$s\nSelected apps: %3$d\nAlready cached (will skip): %4$d\nNew API requests: %5$d</string>
+    <string name="apps_batch_progress_title">AI Redraw in Progress</string>
+    <string name="apps_batch_no_profile">Please configure an AI provider profile in Settings first.</string>
+    <string name="apps_single_editor_title">Edit Icon</string>
+    <string name="apps_custom_text_hint">Custom monogram / text (optional)</string>
+    <string name="apps_ai_prompt_hint">Custom AI prompt override (optional)</string>
+    <string name="apps_ai_generate">Generate with AI</string>
+    <string name="apps_ai_regenerate">Regenerate (Ignore Cache)</string>
+    <string name="apps_export_png">Export PNG</string>
+    <string name="apps_reset_override">Reset to Theme Default</string>
+    <string name="apps_empty">No matching apps found.</string>
+
+    <!-- Themes -->
+    <string name="themes_title">Theme Projects</string>
+    <string name="themes_new">New Theme</string>
+    <string name="themes_active">Active</string>
+    <string name="themes_export_config">Export Package Settings</string>
+    <string name="themes_export_name">Icon Pack Name</string>
+    <string name="themes_export_pkg">Package Name</string>
+    <string name="themes_fixed_pkg_hint">Default fixed package lets Niagara update in place without re-selecting.</string>
+    <string name="themes_advanced_custom_pkg">Use independent custom package name</string>
+    <string name="themes_niagara_guide_title">How to Apply in Niagara Launcher</string>
+    <string name="themes_niagara_guide_body">1. Export and install the generated icon pack APK.\n2. Open Niagara Settings → Look → Icon pack.\n3. Select your IconCraft pack.\n4. When you tweak styles later, export again with the same package name to overwrite seamlessly.</string>
+
+    <!-- Settings -->
+    <string name="settings_ai_profiles">AI Provider Profiles</string>
+    <string name="settings_add_profile">Add Profile</string>
+    <string name="settings_profile_name">Profile Name</string>
+    <string name="settings_provider_type">Protocol Type</string>
+    <string name="settings_base_url">Base URL</string>
+    <string name="settings_api_key">API Key</string>
+    <string name="settings_model_name">Model Name (Custom Allowed)</string>
+    <string name="settings_prompt_template">Default Style Prompt</string>
+    <string name="settings_use_reference">Pass original icon as reference</string>
+    <string name="settings_language">Language</string>
+    <string name="lang_system">Follow System</string>
+    <string name="lang_en">English</string>
+    <string name="lang_zh_cn">简体中文</string>
+    <string name="settings_cache_title">AI Icon Cache</string>
+    <string name="settings_cache_clear">Clear Cache</string>
+    <string name="settings_about">Version &amp; Channel</string>
+
+    <!-- Export -->
+    <string name="export_sheet_title">Export Icon Pack APK</string>
+    <string name="export_building">Building &amp; signing APK on-device…</string>
+    <string name="export_success">Icon pack APK is ready!</string>
+    <string name="export_install_now">Install / Update Now</string>
+    <string name="export_save_apk">Save APK File</string>
+    <string name="export_share_apk">Share APK</string>
+    <string name="export_play_hint">Google Play edition exports standard APK files via the system file picker or Share Sheet. Open the saved APK in your file manager to install it for Niagara Launcher.</string>
+</resources>
